@@ -1,0 +1,54 @@
+body {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+h1 {
+  border-bottom: 2px solid #000000;
+  padding-bottom: 0.5rem;
+}
+
+.form-control,
+.mono-card,
+.mono-alert,
+.btn-dark,
+.btn-outline-dark {
+  border-radius: 0;
+}
+
+.form-control {
+  border: 1px solid #000000;
+}
+
+.form-control:focus {
+  border-color: #000000;
+  box-shadow: none;
+}
+
+.mono-alert {
+  border: 1px solid #000000;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.mono-card {
+  border: 1px solid #000000;
+  background-color: #ffffff;
+}
+
+.mono-card .card-title {
+  border-bottom: 1px solid #000000;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.mono-toolbar {
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  padding: 0.75rem 0;
+  margin-bottom: 1rem;
+}
+
+.mono-count {
+  font-weight: bold;
+}
